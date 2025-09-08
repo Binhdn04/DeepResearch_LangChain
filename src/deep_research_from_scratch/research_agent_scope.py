@@ -29,7 +29,10 @@ def get_today_str() -> str:
 # ===== CONFIGURATION =====
 
 # Initialize model
-model = init_chat_model(model="openai:gpt-4.1", temperature=0.0)
+#model = init_chat_model(model="gemini-2.5-flash", temperature=0.0)
+model = init_chat_model(
+    "gemini-2.5-flash", model_provider="google_genai", temperature=0
+)
 
 # ===== WORKFLOW NODES =====
 

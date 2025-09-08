@@ -53,8 +53,8 @@ def get_mcp_client():
     return _client
 
 # Initialize models
-compress_model = init_chat_model(model="openai:gpt-4.1", max_tokens=32000)
-model = init_chat_model(model="anthropic:claude-sonnet-4-20250514")
+compress_model = init_chat_model("google_genai:gemini-2.5-flash", max_tokens=32000)
+model = init_chat_model("google_genai:gemini-2.5-flash")
 
 # ===== AGENT NODES =====
 

@@ -23,10 +23,13 @@ tools = [tavily_search, think_tool]
 tools_by_name = {tool.name: tool for tool in tools}
 
 # Initialize models
-model = init_chat_model(model="anthropic:claude-sonnet-4-20250514")
+#model = init_chat_model(model="anthropic:claude-sonnet-4-20250514")
+model = init_chat_model("google_genai:gemini-2.5-flash")
 model_with_tools = model.bind_tools(tools)
-summarization_model = init_chat_model(model="openai:gpt-4.1-mini")
-compress_model = init_chat_model(model="openai:gpt-4.1", max_tokens=32000) # model="anthropic:claude-sonnet-4-20250514", max_tokens=64000
+#summarization_model = init_chat_model(model="openai:gpt-4.1-mini")
+summarization_model = init_chat_model("google_genai:gemini-2.5-flash")
+#compress_model = init_chat_model(model="openai:gpt-4.1", max_tokens=32000) # model="anthropic:claude-sonnet-4-20250514", max_tokens=64000
+compress_model = init_chat_model("google_genai:gemini-2.5-flash", max_tokens=8192)
 
 # ===== AGENT NODES =====
 

@@ -39,7 +39,7 @@ def get_current_dir() -> Path:
 
 # ===== CONFIGURATION =====
 
-summarization_model = init_chat_model(model="openai:gpt-4.1-mini")
+summarization_model = init_chat_model("google_genai:gemini-2.5-flash")
 tavily_client = TavilyClient()
 
 # ===== SEARCH FUNCTIONS =====
